@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-30T21:34:40.048691",
+    "last_updated": "2026-12-01T10:10:41.609946",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.118"
@@ -112,25 +112,25 @@
     }
   ],
   "readiness_decision": {
-    "recommendation": "go",
-    "priority": 3,
+    "recommendation": "modify",
+    "priority": 2,
     "signals": {
       "hrv": {
-        "status": "amber",
-        "value": 43.0,
-        "baseline_7d": 48.7,
-        "delta_pct": -11.7
+        "status": "green",
+        "value": 51.0,
+        "baseline_7d": 48.3,
+        "delta_pct": 5.6
       },
       "rhr": {
         "status": "green",
-        "value": 52,
+        "value": 47,
         "baseline_7d": 50.3,
-        "delta_bpm": 1.7
+        "delta_bpm": -3.3
       },
       "sleep": {
-        "status": "amber",
-        "hours": 6.36,
-        "quality": 2
+        "status": "red",
+        "hours": 4.6,
+        "quality": 3
       },
       "acwr": {
         "status": "green",
@@ -138,18 +138,18 @@
       },
       "ri": {
         "status": "green",
-        "value": 0.85,
-        "value_yesterday": 1.05
+        "value": 1.13,
+        "value_yesterday": 0.86
       },
       "tsb": {
         "status": "green",
-        "value": 12.5
+        "value": 14.0
       }
     },
     "signal_summary": {
-      "green": 4,
-      "amber": 2,
-      "red": 0,
+      "green": 5,
+      "amber": 0,
+      "red": 1,
       "unavailable": 0
     },
     "phase_context": {
@@ -159,14 +159,23 @@
       "modifier_applied": "build_loosened"
     },
     "race_week_defers": false,
-    "modification": null,
-    "reason": "P3 green light. 4 green, 2 amber (threshold 3), 0 red.",
+    "modification": {
+      "triggers": [
+        "sleep"
+      ],
+      "suggested_adjustments": {
+        "intensity": "preserve",
+        "volume": "reduce",
+        "cap_zone": null
+      }
+    },
+    "reason": "P2 signal count. 1 red (sleep), 0 amber ().",
     "alarm_refs": []
   },
   "history": {
     "available": true,
     "last_generated": "2026-11-15",
-    "age_days": 15,
+    "age_days": 16,
     "total_months": 35,
     "history_confidence": "high"
   },
@@ -192,17 +201,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 28.65,
-      "atl": 16.12,
-      "tsb": 12.53,
-      "ramp_rate": -3.58,
+      "ctl": 27.98,
+      "atl": 13.97,
+      "tsb": 14.01,
+      "ramp_rate": -3.5,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 220.0,
-      "w_prime": 18339,
+      "eftp": 219.8,
+      "w_prime": 18321,
       "w_prime_kj": 18.3,
-      "p_max": 872,
+      "p_max": 871,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -239,12 +248,12 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 52,
-      "hrv": 43.0,
-      "sleep_quality": 2,
-      "sleep_hours": 6.36,
-      "sleep_formatted": "6h21m",
-      "sleep_score": 75.0,
+      "resting_hr": 47,
+      "hrv": 51.0,
+      "sleep_quality": 3,
+      "sleep_hours": 4.6,
+      "sleep_formatted": "4h36m",
+      "sleep_score": 66.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -258,10 +267,10 @@
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": 14.375,
+      "respiration": 14.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 1777,
+      "steps": 19,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -269,18 +278,18 @@
       "fat_g": null,
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
-      "readiness": 72.0
+      "readiness": 74.0
     }
   },
   "derived_metrics": {
-    "recovery_index": 0.85,
-    "recovery_index_yesterday": 1.05,
-    "hrv_baseline_7d": 48.7,
+    "recovery_index": 1.13,
+    "recovery_index_yesterday": 0.86,
+    "hrv_baseline_7d": 48.3,
     "rhr_baseline_7d": 50.3,
-    "hrv_baseline_28d": 50.5,
-    "rhr_baseline_28d": 49.6,
-    "latest_hrv": 43.0,
-    "latest_rhr": 52,
+    "hrv_baseline_28d": 50.0,
+    "rhr_baseline_28d": 49.7,
+    "latest_hrv": 51.0,
+    "latest_rhr": 47,
     "acwr": 0.36,
     "acwr_interpretation": "undertraining",
     "monotony": 0.38,
@@ -292,7 +301,7 @@
     "multi_sport_detected": false,
     "strain": 23.0,
     "stress_tolerance": 0.6,
-    "load_recovery_ratio": 0.7,
+    "load_recovery_ratio": 0.5,
     "tss_7d_total": 61.0,
     "tss_28d_total": 685.0,
     "zone_distribution_7d": {
@@ -398,12 +407,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-03",
-          "end": "2026-11-30"
+          "start": "2026-11-04",
+          "end": "2026-12-01"
         },
         "previous_window": {
-          "start": "2026-10-06",
-          "end": "2026-11-02"
+          "start": "2026-10-07",
+          "end": "2026-11-03"
         },
         "anchors": {
           "5s": {
@@ -438,12 +447,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-03",
-          "end": "2026-11-30"
+          "start": "2026-11-04",
+          "end": "2026-12-01"
         },
         "previous_window": {
-          "start": "2026-10-06",
-          "end": "2026-11-02"
+          "start": "2026-10-07",
+          "end": "2026-11-03"
         },
         "anchors": {
           "60s": {
@@ -473,8 +482,8 @@
       "sustainability_profile": {
         "window": {
           "days": 42,
-          "start": "2026-10-20",
-          "end": "2026-11-30"
+          "start": "2026-10-21",
+          "end": "2026-12-01"
         },
         "weight_kg": 75.3,
         "weight_source": "wellness_extended",
@@ -567,7 +576,7 @@
           },
           "coverage_ratio": 1.0,
           "ftp_used": 220,
-          "w_prime_used": 18339,
+          "w_prime_used": 18321,
           "ftp_staleness_days": 0,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
         }
@@ -631,13 +640,13 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 220.0,
-    "w_prime": 18339,
+    "eftp": 219.8,
+    "w_prime": 18321,
     "w_prime_kj": 18.3,
-    "p_max": 872,
+    "p_max": 871,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-30T21:34:40.047702",
+    "calculation_timestamp": "2026-12-01T10:10:41.608568",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 6,
@@ -646,7 +655,7 @@
       "planned_workouts_7d": 0,
       "ftp_history_days": {
         "indoor": 0,
-        "outdoor": 277
+        "outdoor": 278
       }
     }
   },
@@ -2105,48 +2114,6 @@
   ],
   "wellness_data": [
     {
-      "date": "2026-11-24",
-      "weight_kg": null,
-      "display": {
-        "weight": null
-      },
-      "resting_hr": 47,
-      "hrv_rmssd": 53.0,
-      "hrv_sdnn": null,
-      "sleep_hours": 8.16,
-      "sleep_formatted": "8h9m",
-      "sleep_quality": 1,
-      "sleep_score": 86.0,
-      "mental_energy": null,
-      "avg_sleeping_hr": 49.75,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": 13.75,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": 3232,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": 89.0
-    },
-    {
       "date": "2026-11-25",
       "weight_kg": null,
       "display": {
@@ -2388,7 +2355,7 @@
       "respiration": 14.375,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 1777,
+      "steps": 1936,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2397,6 +2364,48 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": 72.0
+    },
+    {
+      "date": "2026-12-01",
+      "weight_kg": null,
+      "display": {
+        "weight": null
+      },
+      "resting_hr": 47,
+      "hrv_rmssd": 51.0,
+      "hrv_sdnn": null,
+      "sleep_hours": 4.6,
+      "sleep_formatted": "4h36m",
+      "sleep_quality": 3,
+      "sleep_score": 66.0,
+      "mental_energy": null,
+      "avg_sleeping_hr": 50.0,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": 14.0,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": 19,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": 74.0
     }
   ],
   "planned_workouts": [],
@@ -2413,7 +2422,7 @@
     "total_training_formatted": "1h45m",
     "total_tss": 61,
     "activities_count": 2,
-    "avg_hrv": 48.7,
+    "avg_hrv": 48.3,
     "avg_resting_hr": 50.3
   },
   "race_calendar": {
