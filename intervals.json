@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:32:16.934747",
+  "generated_at": "2026-12-07T22:11:25.356424",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -265,6 +265,57 @@
           "zone": 2,
           "training_load": 2.2271185,
           "decoupling": 1.7189876
+        }
+      ]
+    },
+    {
+      "activity_id": "i219498843",
+      "date": "2026-12-07",
+      "start_datetime": "2026-12-07T10:57:56",
+      "type": "VirtualRide",
+      "name": "easy z2",
+      "interval_summary": [
+        "1x 10m3s 117w",
+        "1x 41m13s 148w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "603s@117w94rpm",
+          "duration_secs": 603,
+          "avg_power": 117,
+          "max_power": 186,
+          "avg_hr": 123,
+          "max_hr": 140,
+          "avg_cadence": 93.990036,
+          "zone": 1,
+          "training_load": 4.9528975,
+          "decoupling": 2.0226269
+        },
+        {
+          "type": "WORK",
+          "label": "2473s@148w94rpm",
+          "duration_secs": 2473,
+          "avg_power": 148,
+          "max_power": 220,
+          "avg_hr": 150,
+          "max_hr": 164,
+          "avg_cadence": 94.45087,
+          "zone": 2,
+          "training_load": 32.387295,
+          "decoupling": 4.219298
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 301,
+          "avg_power": 110,
+          "max_power": 146,
+          "avg_hr": 145,
+          "max_hr": 158,
+          "avg_cadence": 92.14333,
+          "zone": 1,
+          "training_load": 2.2672606,
+          "decoupling": -8.310888
         }
       ]
     }
