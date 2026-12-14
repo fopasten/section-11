@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:02:49.871772",
+  "generated_at": "2026-12-14T22:35:40.914776",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -455,6 +455,242 @@
           "zone": 1,
           "training_load": 3.9672465,
           "decoupling": -24.284683
+        }
+      ]
+    },
+    {
+      "activity_id": "i222793127",
+      "date": "2026-12-14",
+      "start_datetime": "2026-12-14T19:06:07",
+      "type": "VirtualRide",
+      "name": "Indoor Cycling",
+      "interval_summary": [
+        "1x 6m4s 133w",
+        "1x 6m7s 177w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "364s@133w89rpm",
+          "duration_secs": 364,
+          "avg_power": 133,
+          "max_power": 196,
+          "avg_hr": 134,
+          "max_hr": 143,
+          "avg_cadence": 88.51105,
+          "zone": 2,
+          "training_load": 3.7982426,
+          "decoupling": 4.97318
+        },
+        {
+          "type": "WORK",
+          "label": "367s@177w87rpm",
+          "duration_secs": 367,
+          "avg_power": 177,
+          "max_power": 223,
+          "avg_hr": 161,
+          "max_hr": 172,
+          "avg_cadence": 86.642075,
+          "zone": 3,
+          "training_load": 6.936656,
+          "decoupling": 2.8182821
+        }
+      ]
+    },
+    {
+      "activity_id": "i222790851",
+      "date": "2026-12-14",
+      "start_datetime": "2026-12-14T19:04:44",
+      "type": "VirtualRide",
+      "name": "Indoor Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 21,
+          "avg_power": 51,
+          "max_power": 142,
+          "avg_hr": 105,
+          "max_hr": 114,
+          "avg_cadence": 33.57895,
+          "zone": 1,
+          "decoupling": -5.6524982
+        }
+      ]
+    },
+    {
+      "activity_id": "i222789101",
+      "date": "2026-12-14",
+      "start_datetime": "2026-12-14T18:45:22",
+      "type": "VirtualRide",
+      "name": "Indoor Cycling",
+      "interval_summary": [
+        "1x 6m3s 149w",
+        "1x 6m11s 200w",
+        "1x 46s 206w",
+        "1x 6s 32w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "363s@149w89rpm",
+          "duration_secs": 363,
+          "avg_power": 149,
+          "max_power": 213,
+          "avg_hr": 133,
+          "max_hr": 143,
+          "avg_cadence": 89.35734,
+          "zone": 2,
+          "training_load": 4.6903806,
+          "decoupling": 7.0774245
+        },
+        {
+          "type": "WORK",
+          "label": "371s@200w93rpm",
+          "duration_secs": 371,
+          "avg_power": 200,
+          "max_power": 288,
+          "avg_hr": 159,
+          "max_hr": 169,
+          "avg_cadence": 92.940704,
+          "zone": 4,
+          "training_load": 8.754108,
+          "decoupling": 0.8166219
+        },
+        {
+          "type": "WORK",
+          "label": "46s@206w98rpm",
+          "duration_secs": 46,
+          "avg_power": 206,
+          "max_power": 240,
+          "avg_hr": 170,
+          "max_hr": 171,
+          "avg_cadence": 97.78261,
+          "zone": 4,
+          "training_load": 1.1966702,
+          "decoupling": 4.433194
+        },
+        {
+          "type": "WORK",
+          "label": "6s@32w7rpm",
+          "duration_secs": 6,
+          "avg_power": 32,
+          "max_power": 196,
+          "avg_hr": 169,
+          "max_hr": 170,
+          "avg_cadence": 7.2,
+          "zone": 1,
+          "training_load": 0.1264308,
+          "decoupling": 100.0
+        }
+      ]
+    },
+    {
+      "activity_id": "i222784801",
+      "date": "2026-12-14",
+      "start_datetime": "2026-12-14T18:40:54",
+      "type": "VirtualRide",
+      "name": "Indoor Cycling",
+      "interval_summary": [
+        "1x 2m51s 197w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4,
+          "avg_power": 141,
+          "max_power": 190,
+          "avg_hr": 124,
+          "max_hr": 125,
+          "avg_cadence": 85.666664,
+          "zone": 2,
+          "decoupling": 2.1052632
+        },
+        {
+          "type": "WORK",
+          "label": "171s@197w87rpm",
+          "duration_secs": 171,
+          "avg_power": 197,
+          "max_power": 242,
+          "avg_hr": 149,
+          "max_hr": 157,
+          "avg_cadence": 87.04678,
+          "zone": 4,
+          "training_load": 3.6415086,
+          "decoupling": 5.184522
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 6,
+          "avg_power": 93,
+          "max_power": 194,
+          "avg_hr": 154,
+          "max_hr": 156,
+          "avg_cadence": 76.0,
+          "zone": 1,
+          "training_load": 0.12509646,
+          "decoupling": 74.78718
+        }
+      ]
+    },
+    {
+      "activity_id": "i222780476",
+      "date": "2026-12-14",
+      "start_datetime": "2026-12-14T18:17:53",
+      "type": "VirtualRide",
+      "name": "Indoor Cycling",
+      "interval_summary": [
+        "1x 6m6s 138w",
+        "1x 6m7s 185w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "366s@138w89rpm",
+          "duration_secs": 366,
+          "avg_power": 138,
+          "max_power": 196,
+          "avg_hr": 134,
+          "max_hr": 145,
+          "avg_cadence": 88.53973,
+          "zone": 2,
+          "training_load": 4.171466,
+          "decoupling": 7.4787498
+        },
+        {
+          "type": "WORK",
+          "label": "367s@185w86rpm",
+          "duration_secs": 367,
+          "avg_power": 185,
+          "max_power": 228,
+          "avg_hr": 158,
+          "max_hr": 169,
+          "avg_cadence": 86.20765,
+          "zone": 3,
+          "training_load": 7.570548,
+          "decoupling": 7.4165525
+        }
+      ]
+    },
+    {
+      "activity_id": "i222775342",
+      "date": "2026-12-14",
+      "start_datetime": "2026-12-14T18:04:23",
+      "type": "VirtualRide",
+      "name": "Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 601,
+          "avg_power": 141,
+          "max_power": 179,
+          "avg_hr": 129,
+          "max_hr": 147,
+          "avg_cadence": 91.3823,
+          "zone": 2,
+          "training_load": 7.148735,
+          "decoupling": 7.6654773
         }
       ]
     }
