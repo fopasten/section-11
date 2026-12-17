@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:37:26.968238",
+  "generated_at": "2026-12-17T18:39:11.539922",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -940,6 +940,59 @@
           "zone": 1,
           "training_load": 4.4406834,
           "decoupling": 1.9860826
+        }
+      ]
+    },
+    {
+      "activity_id": "i224081052",
+      "date": "2026-12-17",
+      "start_datetime": "2026-12-17T12:43:59",
+      "type": "VirtualRide",
+      "name": "Short Z2",
+      "interval_summary": [
+        "1x 10m3s 116w",
+        "1x 25m 138w",
+        "1x 5m56s 86w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "603s@116w89rpm",
+          "duration_secs": 603,
+          "avg_power": 116,
+          "max_power": 145,
+          "avg_hr": 125,
+          "max_hr": 136,
+          "avg_cadence": 89.45757,
+          "zone": 1,
+          "training_load": 4.1519375,
+          "decoupling": -5.1352906
+        },
+        {
+          "type": "WORK",
+          "label": "1500s@138w96rpm",
+          "duration_secs": 1500,
+          "avg_power": 138,
+          "max_power": 199,
+          "avg_hr": 141,
+          "max_hr": 156,
+          "avg_cadence": 95.62666,
+          "zone": 2,
+          "training_load": 14.577486,
+          "decoupling": -0.43500274
+        },
+        {
+          "type": "WORK",
+          "label": "356s@86w63rpm",
+          "duration_secs": 356,
+          "avg_power": 86,
+          "max_power": 145,
+          "avg_hr": 130,
+          "max_hr": 143,
+          "avg_cadence": 63.084507,
+          "zone": 1,
+          "training_load": 2.3271344,
+          "decoupling": 4.419827
         }
       ]
     }
