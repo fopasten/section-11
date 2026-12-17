@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:23:44.723753",
+  "generated_at": "2026-12-17T00:28:22.299000",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -888,6 +888,58 @@
           "zone": 1,
           "training_load": 3.943866,
           "decoupling": -9.957768
+        }
+      ]
+    },
+    {
+      "activity_id": "i223744896",
+      "date": "2026-12-16",
+      "start_datetime": "2026-12-16T20:15:09",
+      "type": "VirtualRide",
+      "name": "Z2 60m",
+      "interval_summary": [
+        "2x 10m25s 125w",
+        "1x 40m 156w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "625s@125w90rpm",
+          "duration_secs": 647,
+          "avg_power": 130,
+          "max_power": 187,
+          "avg_hr": 130,
+          "max_hr": 145,
+          "avg_cadence": 90.92333,
+          "zone": 2,
+          "training_load": 5.331949,
+          "decoupling": 7.2892494
+        },
+        {
+          "type": "WORK",
+          "label": "2400s@156w93rpm",
+          "duration_secs": 2400,
+          "avg_power": 156,
+          "max_power": 243,
+          "avg_hr": 145,
+          "max_hr": 159,
+          "avg_cadence": 92.565834,
+          "zone": 2,
+          "training_load": 29.755848,
+          "decoupling": 0.9688069
+        },
+        {
+          "type": "WORK",
+          "label": "625s@125w90rpm",
+          "duration_secs": 603,
+          "avg_power": 119,
+          "max_power": 168,
+          "avg_hr": 134,
+          "max_hr": 149,
+          "avg_cadence": 89.785355,
+          "zone": 1,
+          "training_load": 4.4406834,
+          "decoupling": 1.9860826
         }
       ]
     }
