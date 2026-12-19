@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T12:26:35.281311",
+    "last_updated": "2026-12-19T13:00:56.128704",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.118"
@@ -259,7 +259,7 @@
       "respiration": 13.75,
       "body_fat_pct": 24.8,
       "abdomen_cm": null,
-      "steps": 736,
+      "steps": 1194,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -623,7 +623,7 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 5.34,
+          "planned_tss_delta": 3.9,
           "hard_sessions_planned": 0,
           "current_week_hard_days_completed": 3,
           "current_week_hard_days_total": 3,
@@ -663,7 +663,7 @@
     "p_max": 864,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T12:26:35.280341",
+    "calculation_timestamp": "2026-12-19T13:00:56.127876",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -2467,7 +2467,7 @@
       "respiration": 13.75,
       "body_fat_pct": 24.8,
       "abdomen_cm": null,
-      "steps": 736,
+      "steps": 1194,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2485,12 +2485,12 @@
       "name": "Long Z3",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 121,
-      "duration_hours": 3.0,
-      "duration_formatted": "3h",
+      "planned_tss": 79,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Warm-up\n- 15m ramp 120-145W\nMain Block\n- 150m 140-165W\nCool-down\n- 15m 115-135W"
+      "description": "Warm-up\n- 15m ramp 120-145W\nMain Block\n- 90m 140-165W\nCool-down\n- 15m 115-135W"
     },
     {
       "id": 169460399,
