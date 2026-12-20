@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-20T02:23:22.710188",
+    "last_updated": "2026-12-20T08:33:35.642702",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.118"
@@ -137,8 +137,8 @@
         "delta_bpm": null
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
+        "status": "red",
+        "hours": 0.14,
         "quality": null
       },
       "acwr": {
@@ -154,8 +154,8 @@
     "signal_summary": {
       "green": 0,
       "amber": 0,
-      "red": 1,
-      "unavailable": 4
+      "red": 2,
+      "unavailable": 3
     },
     "phase_context": {
       "phase": "Base",
@@ -261,8 +261,8 @@
       "resting_hr": 50,
       "hrv": null,
       "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 0.14,
+      "sleep_formatted": "8m",
       "sleep_score": null,
       "fatigue": null,
       "soreness": null,
@@ -685,7 +685,7 @@
     "p_max": 864,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-20T02:23:22.709235",
+    "calculation_timestamp": "2026-12-20T08:33:35.641716",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 6,
@@ -2598,7 +2598,7 @@
       "resting_hr": 50,
       "hrv_rmssd": 50.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.15,
+      "sleep_hours": 7.16,
       "sleep_formatted": "7h9m",
       "sleep_quality": 2,
       "sleep_score": 82.0,
@@ -2621,7 +2621,7 @@
       "respiration": 13.75,
       "body_fat_pct": 24.8,
       "abdomen_cm": null,
-      "steps": 12693,
+      "steps": 12816,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2640,8 +2640,8 @@
       "resting_hr": null,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 0.14,
+      "sleep_formatted": "8m",
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
