@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-21T01:26:54.557165",
+    "last_updated": "2026-12-21T07:41:33.584468",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.118"
@@ -128,8 +128,8 @@
         "delta_bpm": null
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
+        "status": "red",
+        "hours": 0.38,
         "quality": null
       },
       "acwr": {
@@ -145,8 +145,8 @@
     "signal_summary": {
       "green": 0,
       "amber": 0,
-      "red": 1,
-      "unavailable": 4
+      "red": 2,
+      "unavailable": 3
     },
     "phase_context": {
       "phase": "Build",
@@ -252,8 +252,8 @@
       "resting_hr": 49,
       "hrv": null,
       "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 0.38,
+      "sleep_formatted": "23m",
       "sleep_score": null,
       "fatigue": null,
       "soreness": null,
@@ -676,7 +676,7 @@
     "p_max": 864,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-21T01:26:54.556078",
+    "calculation_timestamp": "2026-12-21T07:41:33.583448",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 6,
@@ -2544,8 +2544,8 @@
       "resting_hr": 50,
       "hrv_rmssd": 50.0,
       "hrv_sdnn": null,
-      "sleep_hours": 7.13,
-      "sleep_formatted": "7h8m",
+      "sleep_hours": 7.16,
+      "sleep_formatted": "7h9m",
       "sleep_quality": 2,
       "sleep_score": 82.0,
       "mental_energy": null,
@@ -2609,7 +2609,7 @@
       "respiration": 13.625,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 6231,
+      "steps": 8550,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -2628,8 +2628,8 @@
       "resting_hr": null,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 0.38,
+      "sleep_formatted": "23m",
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
