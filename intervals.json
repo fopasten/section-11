@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:42:39.198010",
+  "generated_at": "2026-12-24T18:52:08.815517",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -1023,6 +1023,27 @@
           "zone": 1,
           "training_load": 3.6160011,
           "decoupling": -4.045371
+        }
+      ]
+    },
+    {
+      "activity_id": "i227402153",
+      "date": "2026-12-24",
+      "start_datetime": "2026-12-24T08:22:09",
+      "type": "Ride",
+      "name": "Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 22157,
+          "avg_power": 125,
+          "max_power": 662,
+          "avg_hr": 143,
+          "max_hr": 183,
+          "avg_cadence": 69.37484,
+          "zone": 1,
+          "training_load": 181.43546
         }
       ]
     }
