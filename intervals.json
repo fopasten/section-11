@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:05:23.839727",
+  "generated_at": "2026-12-31T17:53:38.137266",
   "version": "3.118",
   "script_hash": "1eed33a9dc1e",
   "scan_hours": 72,
@@ -1035,6 +1035,86 @@
           "zone": 2,
           "training_load": 37.686523,
           "decoupling": -1.2591168
+        }
+      ]
+    },
+    {
+      "activity_id": "i230481499",
+      "date": "2026-12-31",
+      "start_datetime": "2026-12-31T09:24:58",
+      "type": "Ride",
+      "name": "Cycling",
+      "interval_summary": [
+        "1x 16m42s 145w",
+        "1x 15m18s 220w",
+        "1x 23m12s 172w",
+        "1x 10m47s 224w",
+        "1x 1h50m 150w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1002s@145w67rpm",
+          "duration_secs": 1002,
+          "avg_power": 145,
+          "max_power": 426,
+          "avg_hr": 142,
+          "max_hr": 164,
+          "avg_cadence": 66.82517,
+          "zone": 2,
+          "training_load": 10.563326
+        },
+        {
+          "type": "WORK",
+          "label": "918s@220w94rpm",
+          "duration_secs": 918,
+          "avg_power": 220,
+          "max_power": 403,
+          "avg_hr": 170,
+          "max_hr": 177,
+          "avg_cadence": 93.70044,
+          "zone": 4,
+          "training_load": 23.168638,
+          "decoupling": 6.729905
+        },
+        {
+          "type": "WORK",
+          "label": "1392s@172w80rpm",
+          "duration_secs": 1392,
+          "avg_power": 172,
+          "max_power": 431,
+          "avg_hr": 159,
+          "max_hr": 170,
+          "avg_cadence": 79.527695,
+          "zone": 2,
+          "training_load": 22.175968,
+          "decoupling": -1.9295659
+        },
+        {
+          "type": "WORK",
+          "label": "647s@224w92rpm",
+          "duration_secs": 647,
+          "avg_power": 224,
+          "max_power": 583,
+          "avg_hr": 172,
+          "max_hr": 179,
+          "avg_cadence": 92.25039,
+          "zone": 4,
+          "training_load": 16.917482,
+          "decoupling": -0.48974118
+        },
+        {
+          "type": "WORK",
+          "label": "6606s@150w71rpm",
+          "duration_secs": 6606,
+          "avg_power": 150,
+          "max_power": 684,
+          "avg_hr": 156,
+          "max_hr": 194,
+          "avg_cadence": 71.175804,
+          "zone": 2,
+          "training_load": 98.91556,
+          "decoupling": -1.3316739
         }
       ]
     }
